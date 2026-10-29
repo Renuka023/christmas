@@ -1,0 +1,19 @@
+.navbar {
+    background-color:  brown;
+    padding: 15px;
+}
+
+.navbar a {
+
+    color:white;
+    text-decoration: none;
+    font-family: 'Great Vibes', cursive;
+    padding: 15px;
+    cursor: pointer;
+}
+
+.navbar a:hover {
+  background-color: white;
+    border-radius: 0 15px 0 15px;
+    color: black;
+}

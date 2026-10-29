@@ -1,0 +1,55 @@
+.container {
+  width: 100%;
+  background-color: white;
+  padding: 20px;
+}
+
+.top-title {
+  text-align: center;
+  color: brown;
+  font-size: 60px;
+  font-family: 'Great Vibes', cursive;
+  margin-bottom: 20px;
+}
+.text-box h1, h2 {
+  color:brown;
+  font-family: 'Great Vibes', cursive;
+}
+.content {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 40px;
+  font-family: 'Great Vibes', cursive;
+  margin: auto;
+}
+
+
+.text-box button {
+  display: block;
+  margin: 20px 0;
+  background-color: brown;
+  color: white;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 0 15px 0 15px;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.text-box button:hover {
+   background-color: brown;
+}
+.image-box {
+  width: 50%;
+  max-width: 600px;
+  margin-top: 1px;
+}
+
+.image-box img {
+  width: 100%;
+  height: auto;
+  max-height: 500px;
+  object-fit: contain;
+  display: block;
+}

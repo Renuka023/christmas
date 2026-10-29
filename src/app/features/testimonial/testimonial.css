@@ -1,0 +1,113 @@
+
+.top-title {
+  text-align: center;
+  color: brown;
+  font-size: 40px;
+  padding: 2px;
+  margin-top: 20px;
+  font-family: 'Great Vibes', cursive;
+}
+
+.slider {
+  width: 100%;
+  margin: 50px auto;
+  overflow: hidden;
+  text-align: center;
+}
+
+.slides {
+  display: flex;
+  width: 200%;
+  animation: autoslide 6s infinite;
+}
+
+.slide {
+  width: 50%;
+  flex-shrink: 0;
+  box-sizing: border-box;
+  padding: 10px 20px;
+}
+
+.slide img {
+  display: block;
+  width: 160px;
+  height: 160px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid grey;
+  margin: 0 auto;
+}
+
+.slide h3 {
+  margin:20px;
+  color: brown;
+  font-family: 'Great Vibes', cursive;
+}
+
+.slide p {
+  color: grey;
+  font-size: 15px;
+  width: 100%;
+  max-width: 600px;
+  font-family: 'Great Vibes', cursive;
+  margin: 10px auto;
+  line-height: 1.5;
+}
+
+/* Automatic slide movement */
+@keyframes autoslide {
+  0%, 40% {
+    transform: translateX(0);
+  }
+
+  50%, 90% {
+    transform: translateX(-50%);
+  }
+
+  100% {
+    transform: translateX(0);
+  }
+}
+
+/* Dots */
+.dots {
+  margin: 15px;
+}
+
+.dots span {
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  margin: 5px;
+  background: lightgrey;
+  animation: dotcolor 6s infinite;
+}
+
+.dots span:first-child {
+  animation-name: firstdot;
+}
+
+.dots span:last-child {
+  animation-name: seconddot;
+}
+
+@keyframes firstdot {
+  0%, 49% {
+    background: rgb(161, 62, 62);
+  }
+
+  50%, 99% {
+    background: lightgrey;
+  }
+}
+
+@keyframes seconddot {
+  0%, 49% {
+    background: lightgrey;
+  }
+
+  50%, 99% {
+    background: rgb(161, 62, 62);
+  }
+}

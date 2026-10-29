@@ -1,0 +1,208 @@
+
+/* Contact Us heading */
+.top-title {
+  text-align: center;
+  color: brown;
+  font-size: 40px;
+  padding: 2px;
+  margin-top: 20px;
+  font-family: 'Great Vibes', cursive;
+}
+
+/* Main contact page */
+.contact-page {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 40px 5%;
+  font-family: 'Great Vibes', cursive;
+  color: black;
+}
+
+/* Contact layout */
+.contact-container {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 40px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.contact-form {
+  width: 100%;
+  min-width: 0;
+}
+
+/* Name and email row */
+.form-row {
+  display: flex;
+  gap: 20px;
+}
+
+/* Input groups */
+.form-group {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-width: 0;
+  margin-bottom: 22px;
+}
+
+.full-width {
+  width: 100%;
+}
+
+.form-group label {
+  font-size: 15px;
+  margin-bottom: 8px;
+  font-weight: bold;
+}
+
+/* Black-bordered text boxes */
+.form-group input,
+.form-group textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 13px;
+  border: 1px solid black;
+  border-radius: 5px;
+  font-size: 15px;
+  font-family: 'Great Vibes', cursive;
+  color: black;
+  background-color: white;
+}
+
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+  color: #555;
+}
+
+.form-group textarea {
+  min-height: 170px;
+  resize: vertical;
+}
+
+/* Focus effect */
+.form-group input:focus,
+.form-group textarea:focus {
+  outline: none;
+  border: 2px solid brown;
+}
+
+/* Send Message button in center */
+.send-btn {
+  display: block;
+  margin: 20px auto;
+  background-color: brown;
+  color: white;
+  text-align: center;
+  padding: 14px 25px;
+  border: none;
+  border-radius: 5px;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.send-btn:hover {
+  background-color: brown;
+}
+
+/* Right-side contact details */
+.contact-details {
+  padding: 20px;
+  border-radius: 10px;
+  height: fit-content;
+}
+
+.detail-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+.detail-item:last-child {
+  margin-bottom: 0;
+}
+
+/* Brown-highlighted icons */
+.detail-icon {
+  font-size: 27px;
+  color: brown;
+  background-color: #f5e6d3;
+  width: 48px;
+  height: 48px;
+  min-width: 48px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.detail-item h3 {
+  margin: 3px 0 8px;
+  color: brown;
+  font-size: 18px;
+}
+
+.detail-item p {
+  margin: 0;
+  color: #666;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+
+/* Subscribe footer */
+.subscribe-footer {
+  background-color: brown;
+  color: white;
+  text-align: center;
+  padding: 40px 20px 15px;
+  margin-top: 50px;
+  font-family: 'Great Vibes', cursive;
+}
+
+.subscribe-footer h2 {
+  font-size: 28px;
+  margin: 0 0 10px;
+}
+
+/* Email and Subscribe button on separate lines */
+.subscribe-form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  max-width: 350px;
+  margin: 25px auto;
+  gap: 12px;
+}
+
+.subscribe-form input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 13px;
+  border: 1px solid black;
+  border-radius: 5px;
+  font-family: 'Great Vibes', cursive;
+  font-size: 15px;
+  color: black;
+  background-color: white;
+}
+
+.subscribe-form input::placeholder {
+  color: #555;
+}
+
+.subscribe-form button {
+  background-color: black;
+  color: white;
+  padding: 13px 25px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.subscribe-form button:hover {
+  background-color: brown;
+}
+
